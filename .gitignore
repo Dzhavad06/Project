@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Notebooks and local tooling
+.ipynb_checkpoints/
+
+# OS/editor files
+Thumbs.db
+.DS_Store
+
+# Accidental local file
+ssh

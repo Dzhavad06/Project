@@ -1,0 +1,33 @@
+{
+  "rows": 1318,
+  "theme_distribution": {
+    "literature": 907,
+    "science": 411
+  },
+  "tag_distribution": {
+    "s3": 557,
+    "s1": 555,
+    "s2": 206
+  },
+  "source_distribution": {
+    "lit_dostoevsky_white_nights": 414,
+    "lit_chekhov_dog_lady": 207,
+    "science_quantum": 133,
+    "lit_tolstoy_sevastopol": 90,
+    "science_neural_network": 78,
+    "science_schrodinger": 65,
+    "lit_tolstoy_after_ball": 63,
+    "lit_dostoevsky_notes": 58,
+    "lit_pushkin_captain": 44,
+    "science_godel": 34,
+    "science_category_theory": 32,
+    "lit_chekhov_chameleon": 31,
+    "science_random_process": 24,
+    "science_fem": 22,
+    "science_functional_analysis": 12,
+    "science_riemann": 6,
+    "science_probability": 5
+  },
+  "avg_chars": 280.85,
+  "avg_words": 42.77
+}
